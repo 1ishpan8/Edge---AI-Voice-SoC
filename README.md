@@ -1,0 +1,1 @@
+Architected a multi-clock domain, hardware-accelerated audio processing pipeline integrating SPI and UART peripherals, AXI-Stream interfaces, and custom RTL datapathes for real-time digital signal processing.
